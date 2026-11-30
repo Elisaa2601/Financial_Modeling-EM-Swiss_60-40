@@ -5,7 +5,7 @@ from backtest import load_live_data, load_snapshot, run_backtest
 
 st.set_page_config(page_title='60/40 EM + Swiss Bonds', layout='wide')
 
-REPO_URL = 'https://github.com/YOUR-USERNAME/YOUR-REPO'   # <- replace after creating the repo
+REPO_URL = https://github.com/Elisaa2601/Financial_Modeling-EM-Swiss_60-40
 
 
 @st.cache_data(ttl=24 * 3600, show_spinner='Downloading data from Yahoo Finance and FRED...')
