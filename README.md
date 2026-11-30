@@ -3,9 +3,9 @@
 Streamlit app for the 2270 Financial Modeling group assignment (Nova SBE), **Moodle group AJ**:
 Lea Bonus (77755), Nadija Ramcilovic (80749), Risa Marika Celine Coutinho (80660), Elisa Elsner (83062), Andrea Galeano Riano (79551).
 
-- **Live app:** https://YOUR-APP.streamlit.app  <!-- replace after deploying -->
-- **Repository:** https://github.com/YOUR-USERNAME/YOUR-REPO  <!-- replace -->
-
+- **Live app:** https://em-swiss-6040-groupaj.streamlit.app
+- **Repository:** https://github.com/Elisaa2601/Financial_Modeling-EM-Swiss_60-40
+  
 ## What the app does
 
 It backtests our strategy for a euro investor: a share in the iShares MSCI EM UCITS ETF (`EUNM.DE`) and the rest in the
