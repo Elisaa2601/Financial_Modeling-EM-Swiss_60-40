@@ -44,8 +44,7 @@ streamlit run app.py
 
 ## Use of AI
 
-The app code was written with the help of Claude (Anthropic). We checked it by comparing the app's default output with the
-notebook's performance table, testing extreme inputs (0% and 100% EM, one-year samples), and reading every formula against
-the notebook.
+We used Claude as a coding assistant. The investment idea, the choice of the two ETFs and the client profile were our own decisions. AI was used to (i) check the Python code of our backtest notebook, (ii) write the code of the Streamlit app (app.py, backtest.py), and (iii) check that our results make sense.
+We verified the output ourselves. We ran the notebook from start to finish in a fresh Colab session and applied the four data checks from Lecture 3 (shape, date range, missing values, plot). We also checked plausibility: the 60/40 return lies between the returns of its two assets, beta is close to the 0.6 equity weight, and our 2025 EM return in EUR is consistent with MSCI's published figure for the index in EUR. For the app, we confirmed that its default settings reproduce the notebook's performance table and tested extreme inputs (0% and 100% EM). All numbers in this prospectus come from our own runs of the code.
 
 *Course project. Past performance does not predict future results; not investment advice.*
